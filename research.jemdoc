@@ -1,6 +1,6 @@
 # jemdoc: menu{MENU}{research.html}, title{Research | Lei Wu}
 # jemdoc: notime
-= Research
+= Research: The Science of Deep Learning
 
 I work toward a *predictive science of deep learning*: explaining learning mechanisms, predicting training dynamics, and guiding algorithm design. My research moves between mathematical analysis of tractable models and large-scale experiments, with each informing and challenging the other.
 
