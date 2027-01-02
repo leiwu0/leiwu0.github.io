@@ -7,7 +7,7 @@ I work toward a *predictive science of deep learning*: explaining learning mecha
 # For broader reflections on deep learning theory, see my [./research-perspective.html research perspective].
 
 
-== LLM pretraining: modeling, prediction, and design
+== The [https://en.wikipedia.org/wiki/Aerodynamics ``aerodynamics''] of LLM pretraining: modeling, prediction, and design
 
 We seek a macroscopic description of large-scale pretraining through effective equations that capture the mechanisms governing loss dynamics. This approach helps explain training behavior and improve training efficiency.
 
