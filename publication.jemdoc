@@ -5,13 +5,23 @@
 \n 
 
 
+
+
+- Model Merging Reshapes Learning Dynamics: A Functional Scaling Law Perspective\n 
+Binghui Li\*, Qinhan Yu\*, *Lei Wu*, Yuxin Fang\n
+ICLR 2027.
+
 - [https://arxiv.org/abs/2609.02728 Momentum in large-batch training: Polyak enlarges the critical batch size, Nesterov improves data efficiency]\n
 Jia-Nan Wang\*, Zixun Huang\*, Kairui Li\*, Zilin Wang, *Lei Wu*\n
-arXiv preprint, 2026.
+ICLR 2027.
 
 - [https://arxiv.org/abs/2608.24814 Effective learning rate governs loss dynamics in language model pretraining]\n
 Zihan Liu\*, Ruiheng Zheng\*, Shaobo Zhang, Changxin Tian, Kunlong Chen, Zhiqiang Zhang, *Lei Wu*\n
-arXiv preprint, 2026.
+ICLR 2027.
+
+- Exponential Separation between Linear Transformers and Janossy Pooling Networks from a Functional Perspective\n 
+Yuhao Liu, Shaobo Zhang, Zilin Wang,  Binghui Li, *Lei Wu*\n
+ICLR 2027.
 
 - [https://arxiv.org/abs/2602.19691 Smoothness adaptivity in constant-depth neural networks: optimal rates via smooth activations]\n 
 (α-β)  Yuhao Liu, Zilin Wang, *Lei Wu*, Shaobo Zhang\n
